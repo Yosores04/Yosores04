@@ -9,9 +9,9 @@
 <p align="center">
   <a href="https://github.com/Yosores04?tab=repositories">All repositories</a>
   &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/joshua-yosores/">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/joshua-james-g-yosores-a91040412/">LinkedIn</a>
   &nbsp;·&nbsp;
-  <a href="mailto:2201103613@student.buksu.edu.ph">Email</a>
+  <a href="mailto:joshua.yosores@gmail.com">Email</a>
 </p>
 
 ## Selected projects
