@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="254" viewBox="0 0 1120 254">
+  <title>Joshua Yosores</title>
+  <defs>
+    <linearGradient id="burgundy" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#80183D"/>
+      <stop offset=".55" stop-color="#590E2A"/>
+      <stop offset="1" stop-color="#30091A"/>
+    </linearGradient>
+    <linearGradient id="rose" x1="0" y1="1" x2="1" y2="0">
+      <stop stop-color="#AF4A68"/>
+      <stop offset="1" stop-color="#F0ACC0"/>
+    </linearGradient>
+    <clipPath id="frame">
+      <rect width="1120" height="254" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <path fill="url(#burgundy)" d="M0 0h1120v254H0z"/>
+    <g fill="none" stroke="#F0ACC0" stroke-width="1" opacity=".2">
+      <path d="M716 0v254m88-254v254m88-254v254m88-254v254m88-254v254"/>
+      <path d="M692 39h428M692 127h428M692 215h428"/>
+    </g>
+    <g fill="none" stroke="url(#rose)" stroke-width="2">
+      <ellipse cx="892" cy="127" rx="159" ry="62" transform="rotate(-28 892 127)" opacity=".8"/>
+      <ellipse cx="892" cy="127" rx="130" ry="48" transform="rotate(34 892 127)" opacity=".65"/>
+      <circle cx="892" cy="127" r="64" opacity=".45"/>
+    </g>
+    <circle cx="1020" cy="45" r="5" fill="#F4BECF"/>
+    <path d="M892 115q0 12 12 12-12 0-12 12 0-12-12-12 12 0 12-12Z" fill="#FFE9EF"/>
+    <rect x="15" y="15" width="1090" height="224" rx="11" fill="none" stroke="#F0ACC0" stroke-opacity=".34"/>
+  </g>
+
+  <path d="M61 76h46" stroke="#F0ACC0" stroke-width="3" stroke-linecap="round"/>
+  <text x="56" y="151" fill="#FFF3F5" font-family="Georgia, 'Times New Roman', serif" font-size="86" letter-spacing="-2">Joshua Yosores</text>
+  <text x="61" y="194" fill="#FFD2DF" font-family="ui-monospace, Consolas, monospace" font-size="28">@Yosores04</text>
+</svg>
