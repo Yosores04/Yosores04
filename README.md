@@ -3,7 +3,7 @@
 </h1>
 
 <p align="center">
-  I build web applications and REST APIs, with project work in higher education and e-commerce.
+  I build web applications and experiment with real-time graphics in the browser.
 </p>
 
 <p align="center">
@@ -22,14 +22,14 @@ I served as lead developer and system architect on a team project for Bukidnon S
 
 **Stack** · PHP, Laravel, Blade, Tailwind CSS, MySQL
 
-### [Xerxia](https://github.com/Yosores04/E-Commerce-Platform)
+### [Higanbana](https://github.com/Yosores04/Higanbana)
 
-A multi-vendor marketplace project with a Vue storefront and a Laravel backend for managing vendors, catalogs, and orders.
+An interactive 3D study of the red spider lily. The flowers are generated from parametric geometry and rendered as animated particles with custom shaders.
 
-**Stack** · Laravel, Vue 3, Tailwind CSS, MySQL
+**Stack** · TypeScript, Three.js, WebGL, GLSL, Vite
 
-### [Northwind API](https://github.com/Yosores04/northwind-api)
+### [Hipanaw](https://github.com/Yosores04/Hipanaw)
 
-A REST API for querying the Northwind sample database, with endpoints for products, customers, and orders.
+A Bukidnon travel prototype with destination browsing, itinerary planning, simulated bookings, and a dashboard for local travel partners.
 
-**Stack** · JavaScript, Node.js, Express, MySQL
+**Stack** · TypeScript, Next.js, React, Tailwind CSS
